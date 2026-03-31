@@ -1,0 +1,11 @@
+# Environments
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Env variables (kunci rahasia gak boleh bocor ke GitHub)
+.env
